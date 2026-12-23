@@ -48,6 +48,3 @@ The model predicts one of the following:
 - Iris Setosa
 - Iris Versicolor
 - Iris Virginica
-
-## 👨‍💻 Author
-Machine Learning Internship Project
